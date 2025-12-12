@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthyLife Interactive Guide</title>
+    <link rel="stylesheet" href="./css/water_intake.css">
+
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-container container">
+        
+        <h1 class="logo">HS</h1>
+        <input type="checkbox" name="" id="">
+          <div class="hamburger-lines">
+              <span class="line line1"></span>
+              <span class="line line2"></span>
+              <span class="line line3"></span>
+          </div>
+          <ul class="menu-items">
+              <li><a href="/index.html">Home</a></li>
+              <li><a href="/#about">About</a></li>
+              <li><a href="/bmi_calculator.html">BMI Calculator</a></li>
+              <!-- <li><a href="#">Water Intake</a></li> -->
+              <li><a href="./health_tips.html">Health Pro Tips</a></li>
+              <li><a href="/#contact">Contact</a></li>
+          </ul>
+      </div>
+  </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="water-hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Daily Water Intake Calculator</h1>
+        <p>
+            Stay hydrated, stay healthy. Calculate how much water your body 
+            needs each day based on your age, weight, and activity level.
+        </p>
+        <a href="./water_intake.html#calculator" class="hero-btn">Start Calculation</a>
+    </div>
+</section>
+
+<!-- WATER INTAKE CALCULATOR -->
+
+<section id="calculator" class="water-calculator">
+    <h2>Calculate Your Daily Water Intake</h2>
+    <p class="calc-sub">
+        Enter your details below to get a personalized hydration recommendation.
+    </p>
+
+    <div class="calc-box">
+        
+        <div class="input-group">
+            <label>Age</label>
+            <input type="number" id="age" placeholder="e.g. 25">
+        </div>
+
+        <div class="input-group">
+            <label>Weight (kg)</label>
+            <input type="number" id="weight" placeholder="e.g. 55">
+        </div>
+
+        <div class="input-group">
+            <label>Gender</label>
+            <select id="gender">
+                <option value="">-- Select Gender --</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Activity Level</label>
+            <select id="activity">
+                <option value="">-- Select Activity Level --</option>
+                <option value="low">Low (little exercise)</option>
+                <option value="medium">Moderate (3–5 days/week)</option>
+                <option value="high">High (daily or intense training)</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Climate</label>
+            <select id="climate">
+                <option value="">-- Select Climate --</option>
+                <option value="cool">Cool</option>
+                <option value="normal">Normal</option>
+                <option value="hot">Hot climate</option>
+            </select>
+        </div>
+
+        <button class="calc-btn">Calculate</button>
+
+        <div class="result-box">
+            <h3>Your Daily Water Intake:</h3>
+            <p id="waterResult">— L/day</p>
+        </div>
+
+    </div>
+</section>
+<!-- HEALTH TIPS -->
+
+<section class="hydration-section">
+  <h2>💧 Hydration Tips</h2>
+  <p>Staying hydrated is important for muscle growth, recovery, and overall health.</p>
+
+  <div class="tips-box">
+    <h3>Important Hydration Tips</h3>
+    <ul>
+      <li>Drink at least 2–3 liters of water every day.</li>
+      <li>Drink water before, during, and after workouts.</li>
+      <li>Add electrolytes if you sweat heavily.</li>
+      <li>Carry a water bottle everywhere.</li>
+    </ul>
+  </div>
+
+  <button class="more-btn" onclick="toggleMoreTips()">More Tips</button>
+
+  <div id="moreTips" class="hidden">
+    <ul>
+      <li>Eat water-rich foods like watermelon, oranges, and cucumbers.</li>
+      <li>Avoid too much soda or sugary drinks—they dehydrate you.</li>
+      <li>Check your urine color: pale yellow = well hydrated.</li>
+      <li>Drink a glass of water right after waking up.</li>
+    </ul>
+  </div>
+</section>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        HealthyLife © 2025 - Interactive Web Development Project
+    </footer>
+    <script src="./js/water_intake.js"></script>
+
+</body>
+</html>
